@@ -13,10 +13,10 @@ cask "framelog" do
 
   app "Framelog.app"
 
-  postflight do
-    # Prompt the user to click Install Core in the menu bar after dragging to /Applications.
-    puts "Framelog installed. Open the app and click 'Install Core…' to set up the background daemon."
-  end
+  caveats <<~EOS
+    Open Framelog from Applications, then click "Install Core…" in its menu
+    bar menu to start the background daemon.
+  EOS
 
   zap trash: [
     "~/Library/Application Support/Framelog",
