@@ -1,6 +1,6 @@
 cask "framelog" do
-  version "0.17.0"
-  sha256 "e4e464325316862ae82693aa8aeb12e7cb1662382f295d30ee4e782a36ce2359"
+  version "0.18.0"
+  sha256 "5fabca51dc6fdef6bec9f8afca5740c9cbb2124709c83672e2899545ea9e928c"
 
   url "https://github.com/thevedantmodi/framelog/releases/download/v#{version}/Framelog-#{version}.dmg"
   name "Framelog"
